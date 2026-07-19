@@ -1,0 +1,19 @@
+[project]
+name = "edvistaar-sales-intelligence-assistant"
+version = "0.1.0"
+description = "Phase 1 desktop application foundation for Edvistaar AI Sales Intelligence Assistant."
+requires-python = ">=3.12"
+dependencies = [
+    "PySide6>=6.7",
+    "SQLAlchemy>=2.0",
+    "pypdf>=4.0",
+]
+
+[project.scripts]
+edvistaar = "edvistaar_app.main:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.setuptools.package-data]
+edvistaar_app = ["resources/*.svg", "prompts/*.md", "config/*.json"]
